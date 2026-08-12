@@ -1395,3 +1395,187 @@ label {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* threaded replies */
+.report-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reply-toggle {
+  border: 0;
+  background: transparent;
+  color: #8b8b8b;
+  padding: 4px 0;
+  cursor: pointer;
+  font-family: "Eulyoo1945", serif;
+  font-size: 12px;
+}
+
+.reply-toggle:hover {
+  color: var(--red);
+}
+
+.reply-form {
+  margin-top: 12px;
+  padding: 13px 14px;
+  border-top: 1px solid #222;
+  background: #080808;
+}
+
+.reply-form.hidden {
+  display: none;
+}
+
+.reply-form .form-row {
+  margin-bottom: 10px;
+}
+
+.reply-form input,
+.reply-form textarea {
+  width: 100%;
+  border: 1px solid #2d2d2d;
+  background: #0b0b0b;
+  color: var(--white);
+  padding: 10px 11px;
+  font-family: "Eulyoo1945", serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.reply-form input:focus,
+.reply-form textarea:focus {
+  border-color: var(--red-dark);
+}
+
+.reply-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.reply-form-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.reply-submit,
+.reply-cancel {
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #343434;
+  background: #101010;
+  color: #d7d7d7;
+  cursor: pointer;
+  font-family: "Eulyoo1945", serif;
+  font-size: 12px;
+}
+
+.reply-submit:hover {
+  border-color: var(--red);
+}
+
+.reply-cancel {
+  color: #777;
+}
+
+.reply-list {
+  margin-top: 13px;
+  margin-left: 22px;
+  padding-left: 14px;
+  border-left: 1px solid #2a2a2a;
+}
+
+.reply-item {
+  padding: 12px 0;
+  border-top: 1px solid #1d1d1d;
+}
+
+.reply-item:first-child {
+  border-top: 0;
+}
+
+.reply-item-head {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.reply-nickname {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.reply-time {
+  color: #666;
+  font-size: 10px;
+}
+
+.reply-body {
+  margin: 0;
+  color: #bcbcbc;
+  font-size: 13px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 760px) {
+  .reply-toggle {
+    min-height: 40px;
+    padding: 8px 0;
+    font-size: 13px;
+  }
+
+  .reply-form {
+    padding: 12px;
+  }
+
+  .reply-form input,
+  .reply-form textarea {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .reply-list {
+    margin-left: 10px;
+    padding-left: 10px;
+  }
+
+  .reply-submit,
+  .reply-cancel {
+    min-height: 44px;
+  }
+}
+
+
+/* Supabase report status */
+.report-feedback {
+  min-height: 1.5em;
+  margin: 10px 0 0;
+  color: #777;
+  font-size: 12px;
+  text-align: center;
+}
+
+.report-feedback.success {
+  color: #b7b7b7;
+}
+
+.report-feedback.error {
+  color: var(--red);
+}
+
+.report-load-error {
+  color: #8f8f8f;
+}
+
+.submit-report:disabled,
+.reply-submit:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
