@@ -1395,3 +1395,659 @@ label {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* threaded replies */
+.report-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reply-toggle {
+  border: 0;
+  background: transparent;
+  color: #8b8b8b;
+  padding: 4px 0;
+  cursor: pointer;
+  font-family: "Eulyoo1945", serif;
+  font-size: 12px;
+}
+
+.reply-toggle:hover {
+  color: var(--red);
+}
+
+.reply-form {
+  margin-top: 12px;
+  padding: 13px 14px;
+  border-top: 1px solid #222;
+  background: #080808;
+}
+
+.reply-form.hidden {
+  display: none;
+}
+
+.reply-form .form-row {
+  margin-bottom: 10px;
+}
+
+.reply-form input,
+.reply-form textarea {
+  width: 100%;
+  border: 1px solid #2d2d2d;
+  background: #0b0b0b;
+  color: var(--white);
+  padding: 10px 11px;
+  font-family: "Eulyoo1945", serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.reply-form input:focus,
+.reply-form textarea:focus {
+  border-color: var(--red-dark);
+}
+
+.reply-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.reply-form-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.reply-submit,
+.reply-cancel {
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #343434;
+  background: #101010;
+  color: #d7d7d7;
+  cursor: pointer;
+  font-family: "Eulyoo1945", serif;
+  font-size: 12px;
+}
+
+.reply-submit:hover {
+  border-color: var(--red);
+}
+
+.reply-cancel {
+  color: #777;
+}
+
+.reply-list {
+  margin-top: 13px;
+  margin-left: 22px;
+  padding-left: 14px;
+  border-left: 1px solid #2a2a2a;
+}
+
+.reply-item {
+  padding: 12px 0;
+  border-top: 1px solid #1d1d1d;
+}
+
+.reply-item:first-child {
+  border-top: 0;
+}
+
+.reply-item-head {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.reply-nickname {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.reply-time {
+  color: #666;
+  font-size: 10px;
+}
+
+.reply-body {
+  margin: 0;
+  color: #bcbcbc;
+  font-size: 13px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 760px) {
+  .reply-toggle {
+    min-height: 40px;
+    padding: 8px 0;
+    font-size: 13px;
+  }
+
+  .reply-form {
+    padding: 12px;
+  }
+
+  .reply-form input,
+  .reply-form textarea {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .reply-list {
+    margin-left: 10px;
+    padding-left: 10px;
+  }
+
+  .reply-submit,
+  .reply-cancel {
+    min-height: 44px;
+  }
+}
+
+
+/* Supabase report status */
+.report-feedback {
+  min-height: 1.5em;
+  margin: 10px 0 0;
+  color: #777;
+  font-size: 12px;
+  text-align: center;
+}
+
+.report-feedback.success {
+  color: #b7b7b7;
+}
+
+.report-feedback.error {
+  color: var(--red);
+}
+
+.report-load-error {
+  color: #8f8f8f;
+}
+
+.submit-report:disabled,
+.reply-submit:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+
+/* AGL logo branding enhancement */
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.site-brand-copy {
+  min-width: 0;
+}
+
+.site-brand-logo {
+  width: 54px;
+  height: 54px;
+  border: 1px solid #2a2a2a;
+  background: #000;
+  object-fit: cover;
+  flex: 0 0 auto;
+  box-shadow: 0 0 0 1px rgba(211, 18, 27, 0.08);
+}
+
+.notice-brand-card {
+  margin: 0 0 28px;
+  display: grid;
+  grid-template-columns: 124px 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid #242424;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+  position: relative;
+  overflow: hidden;
+}
+
+.notice-brand-card::after {
+  content: "";
+  position: absolute;
+  inset: auto -30px -34px auto;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(211,18,27,0.12), rgba(211,18,27,0) 72%);
+  pointer-events: none;
+}
+
+.notice-brand-logo {
+  width: 124px;
+  height: 124px;
+  object-fit: cover;
+  border: 1px solid #2a2a2a;
+  background: #000;
+}
+
+.notice-brand-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.notice-brand-kicker {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.notice-brand-copy strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 18px;
+}
+
+.notice-brand-copy p {
+  margin: 0;
+  color: #bababa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.archive-title-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.archive-title-row > div {
+  min-width: 0;
+}
+
+.archive-title-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 1px solid #2a2a2a;
+  background: #000;
+  flex: 0 0 auto;
+}
+
+.reports-head-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.reports-logo {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  border: 1px solid #2a2a2a;
+  background: #000;
+  flex: 0 0 auto;
+}
+
+.rule-doc-head-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.rule-doc-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border: 1px solid #252525;
+  background: #000;
+  flex: 0 0 auto;
+}
+
+.record,
+.report-form,
+.report-notice,
+.rule-document,
+.notice-panel {
+  position: relative;
+}
+
+.record::before,
+.report-form::before,
+.report-notice::before,
+.rule-document::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(135deg, rgba(211,18,27,0.02), transparent 22%);
+}
+
+@media (max-width: 760px) {
+  .site-brand {
+    gap: 10px;
+  }
+
+  .site-brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .notice-brand-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 15px;
+  }
+
+  .notice-brand-logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .archive-title-row,
+  .reports-head-main,
+  .rule-doc-head-top {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .archive-title-logo,
+  .reports-logo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .rule-doc-logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .notice-brand-copy strong {
+    font-size: 16px;
+  }
+
+  .notice-brand-copy p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 390px) {
+  .archive-title-row,
+  .reports-head-main {
+    flex-direction: column;
+  }
+
+  .notice-brand-logo,
+  .archive-title-logo,
+  .reports-logo {
+    width: 88px;
+    height: 88px;
+  }
+
+  .site-brand-logo {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+
+/* AGL watermark direction */
+.agl-watermark,
+.agl-watermark-soft,
+.agl-watermark-strong {
+  position: relative;
+  overflow: hidden;
+}
+
+.agl-watermark::before,
+.agl-watermark-soft::before,
+.agl-watermark-strong::before {
+  content: "";
+  position: absolute;
+  inset: auto;
+  pointer-events: none;
+  background-image: url("./assets/agl-logo.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  mix-blend-mode: screen;
+}
+
+.agl-watermark::before {
+  width: 380px;
+  height: 380px;
+  right: -70px;
+  top: 38px;
+  opacity: 0.055;
+  filter: grayscale(1) contrast(1.05);
+}
+
+.agl-watermark-soft::before {
+  width: 220px;
+  height: 220px;
+  right: -30px;
+  top: 20px;
+  opacity: 0.035;
+  filter: grayscale(1);
+}
+
+.agl-watermark-strong::before {
+  width: 320px;
+  height: 320px;
+  right: -40px;
+  top: 34px;
+  opacity: 0.045;
+  filter: grayscale(1) contrast(1.08);
+}
+
+.notice-panel > *,
+.archive > *,
+.report-notice > *,
+.rule-document > * {
+  position: relative;
+  z-index: 1;
+}
+
+.notice-panel,
+.archive,
+.report-notice,
+.rule-document {
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0)),
+    linear-gradient(135deg, rgba(211,18,27,0.03), transparent 28%);
+}
+
+.agency {
+  position: relative;
+}
+
+.agency::after {
+  content: "AGL VERIFIED";
+  display: inline-block;
+  margin-left: 10px;
+  color: rgba(211, 18, 27, 0.72);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}
+
+.record::before,
+.report-form::before {
+  background-image: linear-gradient(135deg, rgba(211,18,27,0.02), transparent 22%);
+}
+
+.report-notice::before,
+.rule-document::before {
+  background-image: url("./assets/agl-logo.jpg");
+}
+
+@media (max-width: 760px) {
+  .agl-watermark::before {
+    width: 240px;
+    height: 240px;
+    right: -46px;
+    top: 62px;
+    opacity: 0.05;
+  }
+
+  .agl-watermark-soft::before,
+  .agl-watermark-strong::before {
+    width: 170px;
+    height: 170px;
+    right: -24px;
+    top: 26px;
+  }
+
+  .agency::after {
+    display: block;
+    margin: 4px 0 0;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 390px) {
+  .agl-watermark::before {
+    width: 190px;
+    height: 190px;
+    right: -42px;
+    top: 70px;
+  }
+}
+
+
+/* AGL worldbuilding integration */
+.agl-institution-summary {
+  display: grid;
+  grid-template-columns: 1.15fr 1.5fr 0.8fr;
+  border: 1px solid var(--line);
+  margin: 28px 0 30px;
+  background: #070707;
+}
+
+.agl-institution-summary > div {
+  padding: 14px 16px;
+  border-right: 1px solid var(--line);
+}
+
+.agl-institution-summary > div:last-child {
+  border-right: 0;
+}
+
+.agl-institution-summary strong {
+  display: block;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.report-internal-note {
+  margin-top: 16px !important;
+  padding-top: 14px;
+  border-top: 1px dashed #2b2b2b;
+  color: #777 !important;
+  font-size: 11px !important;
+}
+
+.db-summary {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 900px) {
+  .agl-institution-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .agl-institution-summary > div {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .agl-institution-summary > div:last-child {
+    border-bottom: 0;
+  }
+
+  .db-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .db-summary > div:nth-child(2) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .db-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .db-summary > div {
+    border-right: 0 !important;
+  }
+
+  .agl-institution-summary {
+    margin: 22px 0 24px;
+  }
+
+  .agl-institution-summary > div {
+    padding: 12px 13px;
+  }
+}
+
+
+/* anomaly definition integration */
+.agl-institution-summary {
+  grid-template-columns: 1.05fr 1.35fr 1.35fr 0.75fr;
+}
+
+.agl-institution-summary > div:nth-child(3) strong {
+  color: #c8c8c8;
+}
+
+.report-notice strong:not(.red) {
+  color: #dedede;
+}
+
+@media (max-width: 980px) {
+  .agl-institution-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .agl-institution-summary > div:nth-child(even) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .agl-institution-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .agl-institution-summary > div {
+    border-right: 0 !important;
+  }
+}
+
+
+/* Eungang Mansion public protocol */
+.protocol-phrase {
+  margin: 16px 0 20px;
+  padding: 14px 16px;
+  border-left: 2px solid var(--red);
+  background: #0b0b0b;
+  color: #ededed;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+@media (max-width: 760px) {
+  .protocol-phrase {
+    margin: 14px 0 18px;
+    padding: 12px 13px;
+    font-size: 13px;
+  }
+}

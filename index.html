@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>AGL 백석동 이상현상 대응 문서 데이터베이스</title>
+  <title>AGL 백석동 이상 현상 대응 문서 데이터베이스</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,29 +13,57 @@
     <header class="site-header">
       <div>
         <div class="agency">AGL / 종말가젯연구소</div>
-        <div class="db-name">백석동 이상현상 대응 문서 데이터베이스</div>
+        <div class="db-name">세계선 이상 현상 관측·대응 아카이브 / 백석동 공개 구역</div>
       </div>
       <div class="status">
-        접속 상태: <span>공개 열람</span>
+        열람 등급: <span>민간인 공개</span>
       </div>
     </header>
 
-    <section id="notice" class="notice-panel" aria-labelledby="notice-title">
+    <section id="notice" class="notice-panel agl-watermark" aria-labelledby="notice-title">
       <p class="classification">[ 하성시 백석동 주민 열람용 ]</p>
 
       <h1 id="notice-title">하성시 백석동<br />이상 현상 대응 문서 데이터베이스</h1>
 
       <div class="divider"></div>
-
       <div class="intro-box">
         <p>
           본 사이트는 <strong>AGL 종말가젯연구소</strong>가 관리하는
-          <strong>하성시 백석동 이상현상 대응 문서 데이터베이스</strong>입니다.
+          <strong>하성시 백석동 이상 현상 대응 문서 데이터베이스</strong>입니다.
         </p>
         <p>
-          백석동 내 가로등과 전봇대 등에 배치된 생활 수칙 안내문을
-          주민이 인터넷을 통해 열람할 수 있도록 동일한 내용을 제공하고 있습니다.
+          AGL은 세계선의 변동과 종말 가능성에 영향을 미치는 이상 현상을 관측·조사하며,
+          현장조사 결과를 바탕으로 민간인 대상 대응 수칙과 온라인 열람본을 작성·배포합니다.
         </p>
+        <p>
+          본 기관에서 말하는 <strong>이상 현상</strong>이란
+          일상적 경험이나 기존의 논리 체계만으로는 설명할 수 없는 초자연적 현상을 뜻합니다.
+          이는 시각·청각 등 감각기관을 통해 직접 관측되는 비교적 명확한 형태로 나타날 수도 있으며,
+          기억·상념·인지의 변화처럼 무형에 가까운 형태로 발생할 수도 있습니다.
+        </p>
+        <p>
+          백석동 내 가로등과 전봇대 등에 배치된 현장 안내문은
+          본 데이터베이스의 공개 열람본과 함께 운용됩니다.
+        </p>
+      </div>
+
+      <div class="agl-institution-summary">
+        <div>
+          <span class="db-label">기관 분류</span>
+          <strong>세계선·종말 이상 현상 연구기관</strong>
+        </div>
+        <div>
+          <span class="db-label">현재 공개 업무</span>
+          <strong>현장조사 / 수칙 배포 / 주민 제보 수집</strong>
+        </div>
+        <div>
+          <span class="db-label">이상 현상 관측유형</span>
+          <strong>감각 관측형 / 기억·상념형 / 기타 미분류</strong>
+        </div>
+        <div>
+          <span class="db-label">문서 대상</span>
+          <strong class="red">민간인 열람용</strong>
+        </div>
       </div>
 
       <div class="notice-heading">하성시 백석동 거주민 대상 생활 수칙 안내문</div>
@@ -75,6 +103,7 @@
         <p>
           온라인 열람본과 현장 배포본의 내용이 서로 다를 경우,
           온라인 열람본을 우선하여 따르십시오.
+          본 페이지는 AGL이 운영해 온 온라인 리플렛 체계를 기반으로 갱신됩니다.
         </p>
       </div>
 
@@ -87,13 +116,13 @@
       </p>
     </section>
 
-    <section id="archive" class="archive hidden" aria-labelledby="archive-title">
+    <section id="archive" class="archive hidden agl-watermark" aria-labelledby="archive-title">
       <div class="archive-head">
         <div>
           <p class="classification">[ AGL / BAEKSEOK RESPONSE ARCHIVE ]</p>
           <h2 id="archive-title">백석동 대응 문서 목록</h2>
           <p class="archive-desc">
-            하성시 백석동에서 확인된 이상현상 및 주민 대응 수칙을 열람할 수 있습니다.
+            하성시 백석동에서 확인된 이상 현상 및 주민 대응 수칙을 열람할 수 있습니다.
           </p>
         </div>
         <button id="backBtn" class="text-button" type="button">← 접속 안내</button>
@@ -105,12 +134,16 @@
           <strong>AGL 종말가젯연구소</strong>
         </div>
         <div>
-          <span class="db-label">관리구역</span>
+          <span class="db-label">관측구역</span>
           <strong>경기도 하성시 백석동</strong>
         </div>
         <div>
-          <span class="db-label">공개등급</span>
-          <strong class="red">주민 열람용</strong>
+          <span class="db-label">문서등급</span>
+          <strong class="red">민간인 열람용</strong>
+        </div>
+        <div>
+          <span class="db-label">관측분류</span>
+          <strong>세계선 변동 가능성 및 현상 유형 조사 중</strong>
         </div>
       </div>
 
@@ -136,7 +169,7 @@
               현재 일부 항목에 대한 수정 및 검열이 진행 중입니다.
             </p>
             <div class="record-tags">
-              <span>야간</span><span>주택가</span><span>주민용</span>
+              <span>현장조사</span><span>야간</span><span>민간인</span>
             </div>
             <button id="openNightRules" class="record-open" type="button">문서 열람</button>
           </article>
@@ -144,16 +177,17 @@
           <article class="record">
             <div class="record-meta">
               <span>BS-RULE-002</span>
-              <span class="red">공개</span>
+              <span class="red">부분 공개</span>
             </div>
             <h3>은강맨션 거주자 생활 수칙</h3>
             <p>
-              은강맨션 거주 주민이 일상생활 중 반드시 숙지해야 하는 생활 수칙. 평소와 다른 일이 발생하더라도, 관리사무소의 별도 안내가 있기 전까지 임의로 건물을 벗어나지 마십시오.
+              은강맨션 거주 주민을 위한 생활 수칙. 현재 대부분의 항목은 수정·검열 중이며,
+              1019 호 및 1219 호 거주자와 관련된 일부 대응 수칙만 공개되어 있습니다.
             </p>
             <div class="record-tags">
-              <span>은강맨션</span><span>거주자</span><span>생활수칙</span>
+              <span>주거구역</span><span>세계선</span><span>민간인</span>
             </div>
-            <button type="button" disabled>문서 준비 중</button>
+            <button id="openMansionRules" class="record-open" type="button">문서 열람</button>
           </article>
 
           <article class="record">
@@ -166,7 +200,7 @@
               은강성당의 교인 및 방문객이 성당 내부와 부속 시설을 이용할 때 반드시 유념해야 할 행동 수칙. 미사 시간 외에 들리는 종소리에는 반응하지 마십시오.
             </p>
             <div class="record-tags">
-              <span>은강성당</span><span>교인</span><span>방문객</span>
+              <span>종교시설</span><span>민간인</span><span>행동요령</span>
             </div>
             <button type="button" disabled>문서 준비 중</button>
           </article>
@@ -178,7 +212,8 @@
             </div>
             <h3>등록되지 않은 문서</h3>
             <p>
-              이 항목은 AGL 데이터베이스의 정상적인 공개 문서 목록에 존재하지 않습니다.
+              이 항목은 AGL 데이터베이스의 정상적인 민간인 공개 문서 목록에 존재하지 않습니다.
+              내부 규정 또는 타 기관 관련 문서일 가능성이 있으나 확인을 시도하지 마십시오.
             </p>
             <div class="record-tags">
               <span class="red">식별 실패</span>
@@ -192,8 +227,251 @@
           <p>
             문서 번호가 존재하지 않거나 동일한 번호의 문서가 둘 이상 표시될 경우,
             해당 문서를 열람하지 말고 브라우저를 종료한 뒤 온라인 데이터베이스에 다시 접속하십시오.
+            AGL 내부 규정은 수천 개의 항목으로 관리되며, 민간 공개 문서는 그 일부에 불과합니다.
           </p>
         </div>
+      </section>
+
+      <section id="mansionRulesPanel" class="document-view hidden" aria-labelledby="mansionRulesTitle">
+        <div class="document-toolbar">
+          <button id="closeMansionRules" class="text-button" type="button">← 문서 목록으로</button>
+          <div class="document-status">
+            <span>BS-RULE-002</span>
+            <span class="red">부분 공개 / 갱신 중</span>
+          </div>
+        </div>
+
+        <article class="rule-document agl-watermark-strong">
+          <header class="rule-doc-head">
+            <p class="classification">[ 은강맨션 거주 민간인 열람용 / AGL 대응 문서 ]</p>
+            <h3 id="mansionRulesTitle">은강맨션 거주자 생활 수칙</h3>
+            <div class="rule-doc-meta">
+              <span>문서 번호: BS-RULE-002</span>
+              <span>업무 분류: 주거구역 현장조사 기반 주민 대응</span>
+              <span>현상 분류: 감각 관측형 / 세계선 중첩 관련 조사 중</span>
+              <span>열람 등급: 민간인</span>
+              <span>최종 갱신: 정보 확인 중</span>
+            </div>
+          </header>
+
+          <div class="rule-intro">
+            <p class="redacted-line">[ 일부 정보 수정 및 검열 중 ]</p>
+            <p>
+              본 문서는 은강맨션 내부 및 인근에서 반복적으로 관측되는 이상 현상에 대응하기 위하여
+              작성되었습니다. 현재 대부분의 항목은 조사 결과 재검토를 이유로 공개가 중단되어 있습니다.
+            </p>
+            <p>
+              은강맨션 내부 또는 인근에서 본 문서에 기재되지 않은 이상 현상을 경험하거나 목격한 경우,
+              가능한 한 빠르게 <strong>AGL 종말가젯연구소에 제보하고 관리사무소에도 신고하십시오.</strong>
+              단, 관리사무소의 별도 안내나 본 문서에 명시된 대피 지시가 없는 한
+              <strong class="red">임의로 은강맨션을 떠나지 마십시오.</strong>
+            </p>
+          </div>
+
+          <section class="rule-section exposed-rule">
+            <div class="section-code">1.</div>
+            <div class="rule-copy">
+              <h4>은강맨션 20층에는 아무도 거주하지 않습니다.</h4>
+
+              <p>
+                현재 세계선의 은강맨션에는 <strong>20층에 거주하는 세대가 존재하지 않습니다.</strong>
+                이는 관리 기록과 AGL의 현장조사 결과가 일치하는 사항입니다.
+              </p>
+
+              <p>
+                엘리베이터 안에서 누군가 20층 버튼을 누르는 것을 보더라도
+                버튼을 다시 확인하거나, 잘못 누른 것이 아니냐고 묻거나,
+                층수를 보고 놀란 기색을 드러내지 마십시오.
+              </p>
+
+              <p>
+                <strong class="red">아무것도 이상하지 않은 것처럼 행동하십시오.</strong>
+                해당 인물의 외모가 익숙해 보이더라도 먼저 아는 체하지 마십시오.
+              </p>
+            </div>
+          </section>
+
+          <section class="redacted-section">
+            <div class="section-code">2.</div>
+            <div>
+              <p class="redacted-line">[ 정보 수정 중 ]</p>
+              <div class="censor-bars">
+                <span></span><span></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="rule-section exposed-rule">
+            <div class="section-code">3.</div>
+            <div class="rule-copy">
+              <h4>1019 호 및 1219 호에는 동일한 인물이 거주하지 않습니다.</h4>
+
+              <div class="case-note">
+                <span>공개 항목 머리말</span>
+                <p>
+                  현재 공개 가능한 내용은 <strong>1019 호 및 1219 호 거주자와 관련된 관측 기록</strong>의 일부입니다.
+                  두 남성은 외견상 쌍둥이로 오인할 정도로 닮아 있으나,
+                  <strong class="red">둘을 동일인으로 취급하거나 서로 혼동해서는 안 됩니다.</strong>
+                </p>
+                <p>
+                  AGL의 현재 세계선 관측 결과, 두 남성은 모두 생존 상태입니다.
+                  따라서 확인을 목적으로 불필요한 대화를 시도하거나,
+                  과거 또는 다른 세계선의 기록과 현재의 인물을 대조하려는 행동을 삼가십시오.
+                  필요한 경우 아래 수칙에 기재된 범위 안에서만 대응해 주십시오.
+                </p>
+              </div>
+
+              <p>
+                1019 호에 거주하는 남성과 1219 호에 거주하는 남자는 매우 닮았습니다.
+                사진이나 짧은 목격만으로는 구분이 어려울 수 있으나,
+                <strong>그 사실을 이유로 두 사람을 같은 사람이라고 판단하지 마십시오.</strong>
+              </p>
+
+              <p>
+                어느 쪽이 진짜인지 확인하거나, 한 사람에게 다른 사람의 이름·호수·행적을 언급하며
+                반응을 시험할 필요가 없습니다. 그러한 행동은 주민의 안전에도, 현 세계선의 안정성에도 도움이 되지 않습니다.
+              </p>
+
+              <h5>3-1. 오후 5시에서 6시 사이, 흙먼지를 뒤집어쓴 남성을 마주친 경우</h5>
+
+              <p>
+                오후 5시에서 6시 사이 은강맨션 앞에서 담배를 피우는 남성이
+                옷과 머리카락에 흙먼지를 뒤집어쓴 모습이라면,
+                귀하께서는 먼저 말을 걸거나 가까이 다가가지 마십시오.
+                그가 귀하께 관심을 보이지 않는다면 평소처럼 지나가는 것으로 충분합니다.
+              </p>
+
+              <p>
+                남성이 라이터를 잃어버렸다며 불을 빌려 달라고 요청할 수 있습니다.
+                이 경우 다른 변명이나 추가적인 호의를 제시하지 말고 다음과 같이 대답하십시오.
+              </p>
+
+              <div class="protocol-phrase">
+                “담배를 피우지 않아 도와드릴 수 없습니다.”
+              </div>
+
+              <p>
+                그 뒤 남성이 어떤 표정을 짓든 대화를 이어갈 필요는 없습니다.
+              </p>
+
+              <p>
+                반대로 같은 시간대에 해당 남성이 담배도 피우지 않은 채
+                은강맨션 정문 앞에 서 있기만 한다면,
+                지나치기 전에 다음과 같이 한 번 물어보십시오.
+              </p>
+
+              <div class="protocol-phrase">
+                “오늘은 맥주 마시러 안 가시나요?”
+              </div>
+
+              <p>
+                정상적인 경우 남성은 웃은 뒤 자리를 뜰 것입니다.
+                그가 질문의 의미를 되묻거나 귀하와 함께 가자고 말하는 경우에 대해서는
+                현재 공개 가능한 대응 수칙이 없습니다.
+                <strong class="red">해당 상황이 발생했다면 제보란에 기록을 남겨 주십시오.</strong>
+              </p>
+
+              <h5>3-2. 늦은 밤, 멀끔하고 다소 화려한 차림의 남성을 마주친 경우</h5>
+
+              <p>
+                늦은 밤 은강맨션 인근 또는 내부에서
+                평소보다 멀끔하고 다소 화려한 차림의 남성을 보았다면,
+                먼저 가까이 다가가 확인하려 하지 마십시오.
+                지나치는 과정에서 <strong>여성용 향수로 추정되는 냄새가 나는지</strong>만 확인하십시오.
+              </p>
+
+              <p>
+                해당 냄새가 확인되었다면 가능한 한 접촉을 피하십시오.
+                대화를 나누거나 그의 목적지를 묻지 마시고,
+                엘리베이터 역시 가급적 함께 이용하지 않는 것을 권장합니다.
+              </p>
+
+              <p>
+                이미 같은 엘리베이터에 탑승했다면
+                <strong class="red">반드시 10층에 도달하기 전에 내리십시오.</strong>
+                귀하의 실제 거주 층이 그보다 위에 있더라도 예외는 없습니다.
+              </p>
+
+              <p>
+                이때 남성이 엘리베이터에서 <strong>11층</strong>을 누를 수 있습니다.
+                1019 호 거주자 또는 1219 호 거주자 중 누구라고 생각하셨든,
+                <strong>왜 10층이 아니라 11층을 누르는지 궁금해하지 마십시오.</strong>
+                질문으로 확인해서도 안 됩니다.
+              </p>
+
+              <h5>3-3. 교복을 입은 남성의 안면에 상처가 있는 경우</h5>
+
+              <p>
+                교복을 입은 남성을 마주쳤고 그의 얼굴에 상처가 보인다면
+                완전히 대화를 피할 필요는 없습니다.
+                필요하다면 “반창고는 붙이고 다녀야 한다”는 정도의 가벼운 말을 건네도 괜찮습니다.
+              </p>
+
+              <p>
+                남성이 쪽팔려서 붙이지 못하겠다는 취지로 대답한다면,
+                다음과 같이 대응하십시오.
+              </p>
+
+              <div class="protocol-phrase">
+                “붙여 준 사람이 서운해하겠습니다.”
+              </div>
+
+              <p>
+                그 뒤에는 해당 상처가 누구에게서 생겼는지,
+                누가 반창고를 붙여 주었는지 묻지 마십시오.
+              </p>
+
+              <p>
+                교복을 입은 남성이 담배를 사다 달라고 하거나,
+                귀하가 소지한 담배를 빌려 달라고 요구하는 경우에는
+                귀하의 판단과 가능한 범위 안에서 자유롭게 응대해도 괜찮습니다.
+                거절하거나 응하는 것 자체가 현재까지 확인된 위험 조건은 아닙니다.
+              </p>
+
+              <p>
+                다만 대화가 자연스럽게 이어지더라도
+                <strong class="red">부모, 형제자매, 가족관계 및 가정사에 관한 질문은 하지 마십시오.</strong>
+                먼저 가족 이야기를 꺼냈다 하더라도 귀하께서 질문을 덧붙이는 것은 권장하지 않습니다.
+              </p>
+
+              <div class="case-note">
+                <span>AGL 공개 조사 메모</span>
+                <p>
+                  1019 호 및 1219 호 거주자와 관련된 전체 조사기록은 현재 공개 대상이 아닙니다.
+                  특히 두 사람의 가족관계, 과거 행적 및 타 세계선 기록을 현재 세계선의 당사자에게 직접 확인하는 행위는 금합니다.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="redacted-section">
+            <div class="section-code">4.</div>
+            <div>
+              <p class="redacted-line">[ 정보 수정 중 ]</p>
+              <div class="censor-bars">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="redacted-section">
+            <div class="section-code">5.</div>
+            <div>
+              <p class="redacted-line">[ 정보 검열 중 ]</p>
+              <div class="censor-bars">
+                <span></span><span></span>
+              </div>
+            </div>
+          </section>
+
+          <footer class="rule-doc-footer">
+            <p>
+              본 문서에 기재되지 않은 은강맨션 관련 현상을 임의로 추론하여 대응하지 마십시오.
+              공개 항목과 다른 반응을 목격하셨다면 이상 현상 제보란을 이용해 주시기 바랍니다.
+            </p>
+            <span>AGL 종말가젯연구소 / 은강맨션 주민 대응 공개본 / 세계선 관련 세부기록 비공개</span>
+          </footer>
+        </article>
       </section>
 
       <section id="nightRulesPanel" class="document-view hidden" aria-labelledby="nightRulesTitle">
@@ -205,12 +483,15 @@
           </div>
         </div>
 
-        <article class="rule-document">
+        <article class="rule-document agl-watermark-strong">
           <header class="rule-doc-head">
             <p class="classification">[ 하성시 백석동 주민 열람용 / AGL 대응 문서 ]</p>
             <h3 id="nightRulesTitle">백석동 야간 귀가 수칙</h3>
             <div class="rule-doc-meta">
               <span>문서 번호: BS-RULE-001</span>
+              <span>업무 분류: 현장조사 기반 주민 대응</span>
+              <span>현상 분류: 감각 관측형 / 인지 영향 가능성 검토 중</span>
+              <span>열람 등급: 민간인</span>
               <span>최종 갱신: 정보 확인 중</span>
             </div>
           </header>
@@ -224,6 +505,9 @@
             <p>
               공개가 중단된 항목을 임의로 복원하거나, 이전에 저장한 문서와 현재 문서를 대조하려는 시도를 삼가십시오.
               <strong class="red">현재 화면에 표시되는 내용만을 유효한 수칙으로 간주해 주시기 바랍니다.</strong>
+              현장조사는 AGL 내부 규정상 별도 임무로 분류되며, 본 문서는 해당 조사 결과 중 민간 공개가 허용된 내용만을 포함합니다.
+              조사 중 확인되는 이상 현상은 물리적 형태를 갖지 않을 수 있으므로,
+              주변 환경뿐 아니라 본인의 기억과 인지 상태에도 변화를 느끼는지 지속적으로 확인하십시오.
             </p>
           </div>
 
@@ -384,7 +668,7 @@
               현재 공개된 항목 외 내용을 기억하고 계시다면 해당 기억을 근거로 행동하지 마십시오.
               문서는 조사 결과에 따라 수정될 수 있습니다.
             </p>
-            <span>AGL 종말가젯연구소 / 하성시 백석동 이상 현상 대응 문서 데이터베이스</span>
+            <span>AGL 종말가젯연구소 / 하성시 백석동 이상 현상 대응 문서 데이터베이스 / 외부기관 관련 기록 비공개</span>
           </footer>
         </article>
       </section>
@@ -401,18 +685,29 @@
           <div class="report-status">접수 상태: <span class="red">OPEN</span></div>
         </div>
 
-        <article class="report-notice">
+        <article class="report-notice agl-watermark-soft">
           <span>AGL NOTICE</span>
           <div>
             <p>
               AGL 종말가젯연구소는 최근 백석동 일대에서 확인되고 있는 이상 현상의 사례를 수집하고 있습니다.
-              주민 여러분께서는 직접 목격하거나 경험한 현상이 있다면 아래 댓글을 통해 가능한 범위에서 정보를 남겨 주십시오.
+              민간인께서는 직접 목격하거나 경험한 현상이 있다면 아래 댓글을 통해 가능한 범위에서 정보를 남겨 주십시오.
+            </p>
+            <p>
+              이상 현상은 반드시 눈에 보이는 형태로만 발생하지 않습니다.
+              설명할 수 없는 소리·형태·움직임을 목격한 경우뿐 아니라,
+              <strong>기억의 누락이나 변형, 특정 상념의 반복, 본인의 것이 아닌 것처럼 느껴지는 기억</strong> 등
+              무형의 변화가 발생한 경우에도 제보 대상으로 간주합니다.
             </p>
             <p>
               특히 본 데이터베이스에 게시된 대응 수칙을 정확히 따랐음에도
               <strong class="red">수칙에 기재되지 않은 현상이 발생했거나, 기존 안내와 다른 결과를 경험한 경우</strong>
               반드시 제보해 주시기 바랍니다.
-              접수된 기록은 향후 수칙의 수정 및 신규 대응 문서 작성에 활용됩니다.
+              접수된 기록은 현장조사 요원의 검토를 거쳐 수칙 수정, 신규 대응 문서 작성,
+              세계선 변동 관련 사례 분류에 활용될 수 있습니다.
+            </p>
+            <p class="report-internal-note">
+              AGL 소속 요원 또는 타 이상 현상 대응기관 관계자는 본 제보란을 이용하지 마십시오.
+              별도 내부 절차를 따르시기 바랍니다.
             </p>
           </div>
         </article>
@@ -438,13 +733,14 @@
               name="reportText"
               rows="7"
               maxlength="800"
-              placeholder="목격 장소, 시간, 현상, 당시 취한 행동 등을 자유롭게 남겨 주십시오."
+              placeholder="발생 장소와 시간, 직접 관측한 현상 또는 기억·상념의 변화, 당시 취한 행동 등을 자유롭게 남겨 주십시오."
               required
             ></textarea>
             <div class="char-count"><span id="reportCount">0</span> / 800</div>
           </div>
 
           <button class="submit-report" type="submit">제보 등록</button>
+          <p id="reportFeedback" class="report-feedback" aria-live="polite"></p>
           <p class="small-note">
             닉네임은 제보마다 새로 입력할 수 있습니다. 실명이나 연락처를 기재할 필요는 없습니다.
           </p>
@@ -459,12 +755,13 @@
       </section>
 
       <footer>
-        <span>AGL ARCHIVE / HASEONG-SI BAEKSEOK-DONG</span>
+        <span>AGL ARCHIVE / WORLDLINE ANOMALY MONITORING / HASEONG-SI BAEKSEOK-DONG</span>
         <span id="clock"></span>
       </footer>
     </section>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
 </body>
 </html>
